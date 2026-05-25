@@ -1,0 +1,49 @@
+P1
+SOAP (Simple Object Access Protocol):
+
+Hiệu suất: SOAP thường nặng hơn do sử dụng XML với cấu trúc phức tạp, dẫn đến overhead cao. Không phù hợp cho hệ thống cần tốc độ phản hồi nhanh.
+
+Bảo mật: SOAP hỗ trợ chuẩn WS-Security, cho phép mã hóa, chữ ký số, và quản lý token phức tạp. Đây là điểm mạnh cho hệ thống tài chính cần tuân thủ chuẩn quốc tế.
+
+Độ phức tạp: Phát triển và bảo trì SOAP phức tạp hơn, yêu cầu nhiều cấu hình và hiểu biết sâu về XML Schema, WSDL.
+
+Khả năng phát triển: SOAP chậm hơn trong việc triển khai tính năng mới do tính cứng nhắc.
+
+Khả năng tích hợp: SOAP dễ tích hợp với các hệ thống doanh nghiệp cũ (ERP, core banking) vốn đã dùng SOAP từ lâu.
+
+REST (Representational State Transfer):
+
+Hiệu suất: REST nhẹ hơn, thường dùng JSON (nhanh hơn XML), phù hợp cho hệ thống cần hiệu suất cao và lượng request lớn.
+
+Bảo mật: REST thường dựa vào HTTPS và token-based authentication (OAuth2, JWT). Đủ an toàn cho ứng dụng người dùng cuối, nhưng không có chuẩn bảo mật phức tạp như WS-Security.
+
+Độ phức tạp: REST đơn giản, dễ phát triển, dễ bảo trì.
+
+Khả năng phát triển: REST linh hoạt, dễ mở rộng, dễ thêm tính năng mới.
+
+Khả năng tích hợp: REST dễ tích hợp với hệ thống hiện đại, mobile app, web app, microservices.
+
+P2
+SOAPWS-Security, XML
+RESTJSON, OAuth2
+Hiệu suất
+Overhead	Cao (XML, WSDL)	Thấp (JSON)
+Tốc độ	Chậm hơn	Nhanh, nhẹ
+Bảo mật
+Chuẩn hỗ trợ	WS-Security, chữ ký số	HTTPS, OAuth2, JWT
+Độ phức tạp
+Phát triển	Phức tạp, nhiều cấu hình	Đơn giản, dễ bảo trì
+Triển khai	Chậm, cứng nhắc	Nhanh, linh hoạt
+Khả năng tích hợp
+Hệ thống cũ	Tích hợp tốt	Không phù hợp
+Hệ thống mới	Không tối ưu	Tích hợp dễ dàng
+
+chuẩn bảo mật WS-Security.
+
+REST: Kiến trúc stateless, thường dùng HTTP, dữ liệu thường ở dạng JSON hoặc XML, bảo mật dựa trên HTTPS và token.
+
+WS-Security: Chuẩn bảo mật cho SOAP, hỗ trợ mã hóa, chữ ký số, quản lý chứng thực.
+
+OAuth2/JWT: Cơ chế xác thực phổ biến trong REST, dùng token để đảm bảo an toàn và tiện lợi cho client.
+
+Idempotent: Tính chất của một phương thức (ví dụ PUT trong REST) đảm bảo nhiều lần gọi cùng request sẽ cho cùng kết quả, không tạo dữ liệu trùng lặp.
